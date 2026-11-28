@@ -169,7 +169,13 @@ const Navbar = () => {
         />
 
         <NavLink to="/#gallery" onClick={closeSidebar} drawer={compactNav} light={transparent}>
-          Live Demos
+          <span className="inline-flex items-center gap-1.5">
+            <span
+              aria-hidden="true"
+              className="h-2 w-2 shrink-0 rounded-full bg-red-600 motion-safe:animate-pulse"
+            />
+            Live Demos
+          </span>
         </NavLink>
 
         <NavLink to="/#pricing" onClick={closeSidebar} drawer={compactNav} light={transparent}>
