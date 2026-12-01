@@ -68,7 +68,7 @@ const DataSecurity = () => {
     const message = encodeURIComponent(
       "Hi, I'd like to request Faalak's data handling documentation, proof of business registration, and/or a signed NDA/DPA."
     );
-    window.open(`https://wa.me/14169104547?text=${message}`, "_blank", "noopener,noreferrer");
+    window.open(`https://wa.me/19058050369?text=${message}`, "_blank", "noopener,noreferrer");
   };
 
   return (

@@ -53,7 +53,7 @@ const App = () => {
       <MobileCallPopup />
 
       <a
-        href="https://wa.me/14169104547?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Faalak%20AI%20Automation."
+        href="https://wa.me/19058050369?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Faalak%20AI%20Automation."
         target="_blank"
         rel="noreferrer"
         aria-label="Chat with Faalak on WhatsApp"

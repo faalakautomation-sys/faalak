@@ -21,7 +21,7 @@ const CaseStudyDetail = () => {
     const message = encodeURIComponent(
       `Hi, I saw the ${study.title} case study and would like results like that for my business.`
     );
-    window.open(`https://wa.me/14169104547?text=${message}`, "_blank", "noopener,noreferrer");
+    window.open(`https://wa.me/19058050369?text=${message}`, "_blank", "noopener,noreferrer");
   };
 
   const handleTalkToOlivia = () => {

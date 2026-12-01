@@ -168,7 +168,7 @@ const Footer = () => {
             <div className="mt-7 space-y-3 text-sm text-gray-600">
               <p className="flex items-center gap-3"><FiMapPin className="text-primary" /> Toronto, Canada</p>
               <p className="flex items-center gap-3"><FiUser className="text-primary" /> Faalak AI Automation</p>
-              <a href="tel:+14169104547" className="flex items-center gap-3 hover:text-primary"><FiPhone className="text-primary" /> +1 416 910 4547</a>
+              <a href="tel:+19058050369" className="flex items-center gap-3 hover:text-primary"><FiPhone className="text-primary" /> +1 905 805 0369</a>
               <a href="mailto:info@faalak.com" className="flex items-center gap-3 hover:text-primary"><FiMail className="text-primary" /> info@faalak.com</a>
               <a href="mailto:sales@faalak.com" className="flex items-center gap-3 hover:text-primary"><FiMail className="text-primary" /> sales@faalak.com</a>
             </div>

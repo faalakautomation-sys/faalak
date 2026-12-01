@@ -66,7 +66,7 @@ const PrivacyPolicy = () => (
         For privacy questions or requests, email{" "}
         <a className="font-medium text-[#985236] hover:underline" href="mailto:info@faalak.com">info@faalak.com</a>
         {" "}or call{" "}
-        <a className="font-medium text-[#985236] hover:underline" href="tel:+14169104547">+1 (416) 910-4547</a>.
+        <a className="font-medium text-[#985236] hover:underline" href="tel:+19058050369">+1 (905) 805-0369</a>.
       </p>
     </section>
   </LegalPageLayout>

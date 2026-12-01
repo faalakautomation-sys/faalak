@@ -26,7 +26,7 @@ const TermsOfService = () => (
         Appointment times are subject to availability and are not confirmed until the booking process confirms them. Please provide accurate booking details. To cancel or reschedule, contact Faalak as soon as possible at{" "}
         <a className="font-medium text-[#985236] hover:underline" href="mailto:info@faalak.com">info@faalak.com</a>
         {" "}or{" "}
-        <a className="font-medium text-[#985236] hover:underline" href="tel:+14169104547">+1 (416) 910-4547</a>.
+        <a className="font-medium text-[#985236] hover:underline" href="tel:+19058050369">+1 (905) 805-0369</a>.
         Any service-specific cancellation or payment terms agreed with you also apply.
       </p>
     </section>
@@ -58,7 +58,7 @@ const TermsOfService = () => (
         Questions about these terms? Email{" "}
         <a className="font-medium text-[#985236] hover:underline" href="mailto:info@faalak.com">info@faalak.com</a>
         {" "}or call{" "}
-        <a className="font-medium text-[#985236] hover:underline" href="tel:+14169104547">+1 (416) 910-4547</a>.
+        <a className="font-medium text-[#985236] hover:underline" href="tel:+19058050369">+1 (905) 805-0369</a>.
       </p>
     </section>
   </LegalPageLayout>
