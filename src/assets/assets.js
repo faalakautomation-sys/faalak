@@ -280,7 +280,7 @@ export const testimonialsData = [
 export const teamData = [
   {
     name: "Ms. Asiya Jailani",
-    role: "Founder",
+    role: "CTO (Chief Technology Officer)",
     icon: FaCrown,
     iconColorClass: "border-amber-200 bg-amber-50 text-amber-800",
     bio: "Sets the vision for Faalak and leads the team building AI voice agents and automation for growing businesses.",
@@ -300,11 +300,11 @@ export const teamData = [
     bio: "Advises on contracts, compliance, and legal structure so Faalak and its clients operate on solid ground.",
   },
   {
-    name: "Ms. Maya",
+    name: "Ms. Olivia",
     role: "Virtual Assistant · Business Analytics",
     icon: FiBarChart2,
     iconColorClass: "border-green-200 bg-green-50 text-green-800",
-    bio: "Maya turns business data into clear, AI-generated analytics reports that reveal trends and opportunities. These insights help us understand each business end to end, then design and continually refine voice agents to sound natural, work smoothly, and deliver the right experience for every client.",
+    bio: "Olivia turns business data into clear, AI-generated analytics reports that reveal trends and opportunities. These insights help us understand each business end to end, then design and continually refine voice agents to sound natural, work smoothly, and deliver the right experience for every client.",
   },
   {
     name: "Mr. John Markie",

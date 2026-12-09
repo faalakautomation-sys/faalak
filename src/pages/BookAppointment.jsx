@@ -255,13 +255,17 @@ const BookAppointment = () => {
                 <input id="booking-name" name="name" value={formData.name} onChange={handleChange} required maxLength={100} autoComplete="name" placeholder="Name" className="rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 outline-none placeholder:text-gray-400 focus:border-primary" />
                 <label className="sr-only" htmlFor="booking-email">Email</label>
                 <input id="booking-email" name="email" type="email" value={formData.email} onChange={handleChange} required maxLength={254} autoComplete="email" placeholder="Email" className="rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 outline-none placeholder:text-gray-400 focus:border-primary" />
+                <p className="text-xs leading-5 text-[#82786f]">
+                  We&apos;ll send your booking confirmation and one-hour reminder to this number on WhatsApp.
+                </p>
                 <PhoneNumberInput
                   id="booking-phone"
                   value={formData.phoneNumber}
                   country={phoneCountry}
                   onChange={(value) => setFormData((current) => ({ ...current, phoneNumber: value }))}
                   onCountryChange={setPhoneCountry}
-                  placeholder="Phone number (optional)"
+                  required
+                  placeholder="Phone number"
                   className="flex min-w-0 flex-col"
                   selectClassName="max-w-36 rounded-xl border border-gray-200 bg-white px-3 py-3 text-sm text-gray-900 outline-none focus:border-primary"
                   inputClassName="min-w-0 flex-1 rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 outline-none placeholder:text-gray-400 focus:border-primary"

@@ -26,10 +26,13 @@ const footerServices = [
 ];
 
 const buildOptions = [
-  { title: "Conversational agents - Inbound & Outbound", description: "Voice and chat agents for sales, service and follow-up." },
+  { title: "Conversations Agent Inbound", description: "Answer inbound calls and support customers around the clock." },
+  { title: "Conversations Agent Outbound", description: "Reach out to leads and customers for sales, service and follow-up." },
   { title: "Website chatbots", description: "Answer website visitors and capture leads around the clock." },
-  { title: "Appointment booking & CRM", description: "Book appointments and keep customer details organized." },
-  { title: "Lead Notifications", description: "Receive new caller details by WhatsApp or SMS." },
+  { title: "Appointment Booking System", description: "Let customers book appointments and receive timely reminders." },
+  { title: "Custom CRM Integration", description: "Connect your business workflows with your existing CRM." },
+  { title: "WhatsApp Lead Alerts", description: "Receive new caller and lead details through WhatsApp." },
+  { title: "WhatsApp Automation", description: "Automate WhatsApp conversations and customer follow-ups." },
   { title: "Marketing Brand Messaging Notifications", description: "Send permission-based WhatsApp or SMS follow-ups after calls." },
   { title: "Something else", description: "A workflow specific to your business." },
 ];

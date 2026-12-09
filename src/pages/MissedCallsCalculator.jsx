@@ -129,7 +129,7 @@ const MissedCallsCalculator = () => {
             id="missed-calls-heading"
             className="font-display max-w-2xl text-3xl font-semibold leading-[1.06] tracking-[-0.045em] text-[#171717] sm:text-4xl md:text-5xl"
           >
-            What are missed calls costing you?
+            How much Business/Dollars are you missing?
           </h1>
 
           <div className="mt-9 grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
