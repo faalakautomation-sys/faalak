@@ -102,6 +102,13 @@ export const resourceTopics = {
           "Pilot a narrow workflow, review the results with the team, and adjust it before expanding. A measured rollout is easier to troubleshoot than automating every call at once.",
         ],
       },
+      {
+        title: "How WhatsApp automation can turn inquiries into bookings",
+        paragraphs: [
+          "Customers often message a business to ask about services, availability, or next steps. A well-designed WhatsApp workflow can respond to common questions, collect the details a team needs, and guide customers toward an appointment or a human follow-up.",
+          "Keep the workflow clear about what it can handle, use approved business information, and give customers a path to reach a person. Appointment confirmations and timely reminders can help customers stay informed after they book.",
+        ],
+      },
     ],
   },
   "live-demos": {

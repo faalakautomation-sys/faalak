@@ -2,14 +2,15 @@ import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import { FiArrowUpRight, FiCalendar, FiMessageCircle, FiPhoneCall } from "react-icons/fi";
 import notificationWorkflow from "../assets/faalak-notification-workflow.svg";
+import whatsappAutomationImage from "../assets/whatsapp-automatino.jpeg";
 import { industriesMenu } from "../data/menuData";
 import { industryPresets } from "../data/industryPresets";
 import Title from "./Title";
 
 const featuredCapabilities = [
-  { icon: FiPhoneCall, label: "Calls answered around the clock" },
-  { icon: FiCalendar, label: "Appointment requests captured" },
-  { icon: FiMessageCircle, label: "Lead details sent to your team" },
+  { icon: FiMessageCircle, label: "Instant answers to common questions" },
+  { icon: FiCalendar, label: "Bookings and follow-ups automated" },
+  { icon: FiPhoneCall, label: "Lead details shared with your team" },
 ];
 
 const industryCards = industryPresets
@@ -27,7 +28,14 @@ const industryCards = industryPresets
     };
   })
   .filter(Boolean);
-const featuredIndustry = industryCards[0];
+const featuredIndustry = {
+  name: "WhatsApp Automation",
+  emphasis: "Turn customer questions into helpful replies, bookings and follow-ups.",
+  description: "Automate common WhatsApp conversations, capture leads and send timely updates while keeping your team in control.",
+  image: whatsappAutomationImage,
+  imageAlt: "WhatsApp automation flow showing customer inquiries, AI responses, appointment booking and follow-up reminders",
+  href: "/resources/blog",
+};
 
 export const WhoItsFor = () => (
     <motion.section
@@ -48,39 +56,40 @@ export const WhoItsFor = () => (
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="faalak-work-featured group relative isolate flex flex-col overflow-hidden rounded-2xl bg-[#14202b] p-5 text-white sm:p-7"
+          className="faalak-work-featured group relative isolate overflow-hidden rounded-2xl bg-[#14202b] text-white"
         >
-          <img
-            src={featuredIndustry.image}
-            alt={featuredIndustry.imageAlt}
-            className="absolute inset-0 -z-20 h-full w-full object-cover transition duration-700 group-hover:scale-[1.03]"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/55 via-black/35 to-black/85" />
+          <div className="grid md:grid-cols-[1.2fr_1fr]">
+            <div className="flex items-center justify-center bg-white p-3 sm:p-5 lg:p-7">
+              <img
+                src={featuredIndustry.image}
+                alt={featuredIndustry.imageAlt}
+                className="h-auto max-h-[34rem] w-full object-contain"
+                loading="lazy"
+              />
+            </div>
+            <div className="flex flex-col justify-center p-5 pb-20 sm:p-7 sm:pb-20 lg:p-10 lg:pb-20">
+              <div className="flex items-center justify-between gap-3">
+                <p className="text-sm font-semibold tracking-wide">{featuredIndustry.name}</p>
+                <span className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-medium text-white/90">
+                  Made for Canada
+                </span>
+              </div>
+              <h3 className="mt-6 max-w-2xl text-2xl font-semibold leading-tight tracking-tight sm:text-3xl lg:text-4xl">
+                {featuredIndustry.emphasis}
+              </h3>
+              <p className="mt-3 max-w-2xl text-sm leading-5 text-white/85 sm:text-base sm:leading-6">
+                {featuredIndustry.description}
+              </p>
 
-          <div className="flex items-center justify-between gap-3">
-            <p className="text-sm font-semibold tracking-wide">{featuredIndustry.name}</p>
-            <span className="rounded-full border border-white/30 bg-black/20 px-3 py-1 text-xs font-medium text-white/90 backdrop-blur-sm">
-              Made for Canada
-            </span>
-          </div>
-
-          <div className="mt-auto max-w-3xl pb-5 pt-16 sm:pb-6">
-            <h3 className="max-w-2xl text-2xl font-semibold leading-tight tracking-tight sm:text-3xl lg:text-4xl">
-              {featuredIndustry.emphasis}
-            </h3>
-            <p className="mt-3 max-w-2xl text-sm leading-5 text-white/85 sm:text-base sm:leading-6">
-              {featuredIndustry.description}
-            </p>
-
-            <ul className="mt-5 grid gap-3 border-t border-white/35 pt-4 sm:grid-cols-3 sm:gap-4">
-              {featuredCapabilities.map(({ icon: Icon, label }) => (
-                <li key={label} className="flex items-start gap-2.5 text-sm leading-5 text-white/90">
-                  <Icon aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#9fc8ed]" />
-                  <span>{label}</span>
-                </li>
-              ))}
-            </ul>
+              <ul className="mt-5 space-y-3 border-t border-white/35 pt-4">
+                {featuredCapabilities.map(({ icon: Icon, label }) => (
+                  <li key={label} className="flex items-start gap-2.5 text-sm leading-5 text-white/90">
+                    <Icon aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#9fc8ed]" />
+                    <span>{label}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           <Link
