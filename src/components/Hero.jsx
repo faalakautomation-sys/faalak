@@ -23,7 +23,7 @@ const Hero = () => {
         loop
         playsInline
         preload="metadata"
-        className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-[106%] w-full object-cover"
       >
         <source src={assets.hero_video} type="video/mp4" />
       </video>
