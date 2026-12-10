@@ -29,7 +29,6 @@ const Hero = () => {
       </video>
 
       <div className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-black/90 via-black/60 to-black/15 sm:from-black/85 sm:via-black/45" />
-      <div className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-b from-black/35 via-transparent to-[#05070c]" />
 
       <svg
         aria-hidden="true"

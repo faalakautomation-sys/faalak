@@ -180,10 +180,10 @@ export const caseStudies = [
     iconColorClass: "border-red-200 bg-red-50 text-red-800",
   },
   {
-    title: "Scalable AI",
-    description: "Built to grow with your team, your channels, and your customer volume.",
-    detail: "Handles a quiet Tuesday and a 10x traffic spike the same way, with no extra hires required.",
-    icon: FiLayers,
+    title: "Private Data & Security",
+    description: "Client data is handled privately, protected with encrypted connections and access controls.",
+    detail: "We don't sell client data. Regular backups support recovery, while authorized service providers process only the data needed to deliver the service.",
+    icon: FiDatabase,
     iconColorClass: "border-indigo-200 bg-indigo-50 text-indigo-800",
   },
 ]
