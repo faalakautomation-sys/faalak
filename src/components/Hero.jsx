@@ -55,9 +55,6 @@ const Hero = () => {
 
       <div className="relative z-10 mx-auto grid w-full max-w-[1228px] grid-cols-1 items-center gap-8 text-white lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="flex w-full flex-col items-center gap-5 text-center sm:items-start sm:text-left">
-          <p className="text-xs font-semibold tracking-[0.12em] text-white/75 sm:text-sm">
-          Based in Mississauga · Serving the GTA
-          </p>
           <motion.h1
           initial={{ opacity: 0, y: -14 }}
           whileInView={{ opacity: 1, y: 0 }}
